@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Culture date invite</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@700;800;900&display=swap">
+<style>
+:root{--sun:#FFDF80;--ink:#0E4D4A;--red:#E8452C;--deep:#B9301B;--mint:#8FD6C6}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--sun)}
+body{margin:0;color-scheme:light;background:var(--sun);color:var(--ink);font:800 17px/1.4 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,.big{font:400 clamp(44px,13vw,76px)/1.02 'Bagel Fat One',Nunito,sans-serif;margin:0;text-wrap:balance}
+button,.send{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#cover{position:fixed;inset:0;z-index:5;display:grid;place-items:center;overflow:hidden;transition:visibility 0s 1.1s}
+.drape{position:absolute;top:0;bottom:0;width:51%;background:repeating-linear-gradient(90deg,var(--red) 0 34px,#D23A22 34px 48px,var(--deep) 48px 54px);transition:transform 1.1s cubic-bezier(.6,0,.3,1)}
+.drape.l{left:0}.drape.r{right:0}
+#open{position:relative;width:min(84vw,400px);padding:34px 44px;border:5px solid var(--ink);border-radius:26px;background:var(--sun);text-align:center;transform:rotate(-3deg);transition:transform .3s,opacity .25s}
+#open::before,#open::after{content:"";position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:var(--red);border:5px solid var(--ink)}
+#open::before{left:-20px;clip-path:inset(0 0 0 50%)}#open::after{right:-20px;clip-path:inset(0 50% 0 0)}
+#open:hover{transform:rotate(0)}
+#open .big{display:block;font-size:44px;margin-bottom:14px}
+#open .go{display:block;border-top:4px dotted var(--ink);padding-top:14px;font-size:19px;font-weight:900}
+.on #cover{visibility:hidden}.on .drape.l{transform:translateX(-102%)}.on .drape.r{transform:translateX(102%)}.on #open{opacity:0;transform:scale(.8)}
+</style>
+<div id="cover">
+<div class="drape l"></div><div class="drape r"></div>
+<button id="open" type="button"><span class="big">Psst. Got plans?</span><span class="go">Tap to open</span></button>
+</div>
+
+<main id="main" inert>
+<style>
+.top,.tiles{display:block;width:100%}
+#five{display:block;width:100%;border:0;padding:0;background:radial-gradient(circle at 50% 56%,#FFF3CC 0 min(38vw,230px),transparent calc(min(38vw,230px) + 1px))}
+#five svg{display:block;width:min(100%,640px);margin:0 auto;overflow:visible}
+.a{transform:translateX(-46px) rotate(-5deg)}.b{transform:translateX(46px) rotate(5deg)}
+.a,.b{transform-box:fill-box;transform-origin:50% 100%;transition:transform .45s cubic-bezier(.4,1.8,.5,1)}
+.pop{opacity:0;transform:scale(.3);transform-origin:540px 200px;transition:.25s .2s}
+.slap .a,.slap .b{transform:none}.slap .pop{opacity:1;transform:none}
+</style>
+<svg class="top" height="86" aria-hidden="true"><defs><pattern id="val" width="90" height="86" patternUnits="userSpaceOnUse"><path d="M0 0H90V36A45 42 0 0 1 0 36Z" fill="#E8452C"/><path d="M90 36A45 42 0 0 1 0 36" fill="none" stroke="#fff" stroke-width="8"/></pattern></defs><rect width="100%" height="86" fill="url(#val)"/></svg>
+<button id="five" type="button" aria-label="Two cartoon tickets high-fiving. Tap to make them do it again">
+<svg viewBox="215 130 690 358" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+<path class="pop" d="M540 178V140M508 186L488 154M572 186L592 154" fill="none" stroke="#E8452C" stroke-width="11"/>
+<g class="a">
+<g fill="none" stroke="#0E4D4A" stroke-width="12"><path d="M348 440V482H328M428 440V482H408"/><path d="M472 350Q522 326 530 222"/><path d="M302 352Q232 366 246 396Q256 414 300 408"/></g>
+<circle cx="529" cy="218" r="14" fill="#0E4D4A"/>
+<g transform="rotate(-4 386 300)"><path d="M322 160H450A24 24 0 0 1 474 184V346A20 20 0 0 0 474 386V424A24 24 0 0 1 450 448H322A24 24 0 0 1 298 424V386A20 20 0 0 0 298 346V184A24 24 0 0 1 322 160Z" fill="#FFA9BC" stroke="#0E4D4A" stroke-width="8"/>
+<path d="M330 366H444" stroke="#0E4D4A" stroke-width="5" stroke-dasharray="4 13"/>
+<circle cx="352" cy="248" r="12" fill="#0E4D4A"/><path d="M440 234L416 248L440 262" fill="none" stroke="#0E4D4A" stroke-width="7"/>
+<path d="M380 288V306A15 15 0 0 0 410 306V284Z" fill="#E8452C" stroke="#0E4D4A" stroke-width="6"/><path d="M358 278Q390 300 422 274" fill="none" stroke="#0E4D4A" stroke-width="7"/>
+<text x="386" y="424" text-anchor="middle" font-family="'Bagel Fat One',sans-serif" font-size="44" fill="#0E4D4A">$100</text></g>
+</g>
+<g class="b">
+<g fill="none" stroke="#0E4D4A" stroke-width="12"><path d="M652 440V482H672M732 440V482H752"/><path d="M608 350Q558 326 550 222"/><path d="M780 350Q836 352 850 296"/></g>
+<circle cx="551" cy="218" r="14" fill="#0E4D4A"/>
+<path d="M862 330L880 276" stroke="#E8452C" stroke-width="8"/><path d="M850 296L832 336M850 296L868 336" stroke="#0E4D4A" stroke-width="4"/>
+<path d="M828 336H872L882 396Q882 412 866 412H834Q818 412 818 396Z" fill="#fff"/><path d="M825 354H875L882 396Q882 412 866 412H834Q818 412 818 396Z" fill="#A0623A"/><path d="M828 336H872L882 396Q882 412 866 412H834Q818 412 818 396Z" fill="none" stroke="#0E4D4A" stroke-width="6"/>
+<g transform="rotate(4 694 300)"><path d="M630 160H758A24 24 0 0 1 782 184V346A20 20 0 0 0 782 386V424A24 24 0 0 1 758 448H630A24 24 0 0 1 606 424V386A20 20 0 0 0 606 346V184A24 24 0 0 1 630 160Z" fill="#8FD6C6" stroke="#0E4D4A" stroke-width="8"/>
+<path d="M638 366H752" stroke="#0E4D4A" stroke-width="5" stroke-dasharray="4 13"/>
+<path d="M610 238H778" stroke="#0E4D4A" stroke-width="7" stroke-linecap="butt"/><path d="M634 234H688V252A20 20 0 0 1 668 272H654A20 20 0 0 1 634 252ZM700 234H754V252A20 20 0 0 1 734 272H720A20 20 0 0 1 700 252Z" fill="#0E4D4A"/><path d="M646 256L658 242M712 256L724 242" stroke="#fff" stroke-width="5"/><path d="M708 214Q728 198 748 210M672 308Q704 318 724 296" fill="none" stroke="#0E4D4A" stroke-width="7"/>
+<text x="694" y="424" text-anchor="middle" font-family="'Bagel Fat One',sans-serif" font-size="44" fill="#0E4D4A">$100</text></g>
+</g>
+</svg>
+</button>
+<svg class="tiles" height="48" aria-hidden="true"><defs><pattern id="tile" width="48" height="48" patternUnits="userSpaceOnUse"><g transform="scale(.6667)"><rect width="72" height="72" fill="#0E4D4A"/><rect x="3" y="3" width="66" height="66" fill="#BFE6DC"/><g fill="#E8452C"><ellipse cx="36" cy="20" rx="8" ry="13"/><ellipse cx="36" cy="52" rx="8" ry="13"/><ellipse cx="20" cy="36" rx="13" ry="8"/><ellipse cx="52" cy="36" rx="13" ry="8"/></g><circle cx="36" cy="36" r="8" fill="#FFD75E"/><path d="M3 3h15a15 15 0 0 1-15 15zM69 3v15a15 15 0 0 1-15-15zM3 69v-15a15 15 0 0 1 15 15zM69 69h-15a15 15 0 0 1 15-15z" fill="#0E4D4A"/></g></pattern></defs><rect width="100%" height="48" fill="url(#tile)"/></svg>
+
+<style>
+.body{max-width:640px;margin:0 auto;padding:26px 18px 40px;text-align:center}
+.body>p{margin:12px auto 0;font-size:18px;max-width:30em}
+fieldset{border:0;margin:24px 0 0;padding:0}
+legend{padding:0;margin:0 auto 10px;font-size:19px;font-weight:900}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{position:relative;display:grid;place-items:center;min-height:56px;padding:8px 10px;border-radius:16px;background:#fff;border:3px solid #fff;font-weight:900;cursor:pointer;transition:transform .15s}
+.opts label:active{transform:scale(.96)}
+.opts input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opts label:has(:checked){background:var(--mint);border-color:var(--ink)}
+.opts label:has(:focus-visible){outline:4px solid var(--ink);outline-offset:2px}
+#reply{margin-top:26px;padding:20px;border-radius:22px;background:var(--ink);color:#fff}
+#msg{margin:0;font-size:20px;font-weight:900}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.send,#copy{flex:1 1 180px;min-height:52px;display:grid;place-items:center;border-radius:16px;font-weight:900;text-decoration:none;border:3px solid #fff}
+.send{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+#copy{background:transparent;color:#fff}
+#reply :focus-visible{outline-color:#fff}
+.opts .no{grid-column:1/-1;background:transparent;border:3px dashed var(--ink)}
+.opts .no:has(:checked){background:var(--red);border:3px solid var(--ink);color:#1c0a06}
+.sign{font-weight:900}
+</style>
+<div class="body">
+<h1>Be my culture “date”?</h1>
+<p>We both have $100 in SG Culture Pass credits. Let’s go be cultured together.</p>
+<fieldset><legend>Pick our plan</legend><div class="opts">
+<label><input type="radio" name="plan" id="p1" value="see a show">See a show</label>
+<label><input type="radio" name="plan" id="p2" value="wander a museum">Museum wander</label>
+<label><input type="radio" name="plan" id="p3" value="do a food experience">Food experience</label>
+<label><input type="radio" name="plan" id="p4" value="make something">Make something</label>
+<label class="no"><input type="radio" name="plan" id="p5" value="no">No, I’m not interested. Fark yew</label>
+</div></fieldset>
+<fieldset id="when"><legend>When are you free?</legend><div class="opts">
+<label><input type="radio" name="day" id="d1" value="A weekday evening works for me.">Weekday evening</label>
+<label><input type="radio" name="day" id="d2" value="Saturday works for me.">Saturday</label>
+<label><input type="radio" name="day" id="d3" value="Sunday works for me.">Sunday</label>
+<label><input type="radio" name="day" id="d4" value="You pick the day.">You pick</label>
+</div></fieldset>
+<div id="reply">
+<p id="msg" aria-live="polite">Pick one of each and I’ll write your reply for you.</p>
+<div class="acts" id="acts" hidden><a class="send" id="send" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a><button id="copy" type="button">Copy reply</button></div>
+</div>
+<p class="sign">From, Yonners</p>
+</div>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement,main=$('main');
+const val=n=>document.querySelector(`[name=${n}]:checked`);
+let text='',t;
+const five=()=>{main.classList.remove('slap');clearTimeout(t);t=setTimeout(()=>main.classList.add('slap'),260)};
+const open=quick=>{root.classList.add('on');main.inert=false;if(quick)main.classList.add('slap');else t=setTimeout(five,650)};
+const draw=()=>{const p=val('plan'),d=val('day');if(!p&&!d)return;
+const no=p?.value==='no';$('when').hidden=no;
+if(no){clearTimeout(t);main.classList.remove('slap')}else if(root.classList.contains('on')&&!main.classList.contains('slap'))five();
+if(!no&&!(p&&d)){$('acts').hidden=true;$('msg').textContent=p?'Good choice. Now pick a day.':'Noted. Now pick a plan.';return}
+text=no?'No, I’m not interested. Fark yew.':`Okay Yonners, I’m in! Let’s ${p.value}. ${d.value}`;
+$('msg').textContent=text;$('send').href='https://wa.me/?text='+encodeURIComponent(text);$('acts').hidden=false;$('copy').textContent='Copy reply'};
+$('open').onclick=()=>open();
+$('five').onclick=five;
+main.addEventListener('change',draw);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='Copied'}catch{$('copy').textContent='Hold the text to copy'}};
+}
+</script>
+</body>
+</html>
